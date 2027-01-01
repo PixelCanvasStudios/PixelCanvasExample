@@ -340,3 +340,4 @@ Samples/
 
 # Sentry files
 .sentry-native
+!/Plugins/Sentry/Source/ThirdParty/Win64/**
